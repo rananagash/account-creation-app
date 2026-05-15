@@ -18,6 +18,7 @@
   "homepage": "https://github.com/rananagash/account-creation-app#readme",
   "description": "",
   "dependencies": {
-    "cors": "^2.8.6"
+    "cors": "^2.8.6",
+    "mysql2": "^3.22.3"
   }
 }
